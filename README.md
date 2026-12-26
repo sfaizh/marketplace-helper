@@ -1,4 +1,4 @@
-# Marketplace Relister
+# Marketplace Helper
 
 A Playwright script that saves one of your own Facebook Marketplace listings to a local folder, then fills in a new listing from that copy.
 
